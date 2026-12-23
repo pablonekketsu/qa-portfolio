@@ -14,7 +14,7 @@ def test_valid_login(page:Page):
 @pytest.mark.parametrize("username,password,error",[
     ("standard_user", "wrong_password", "Username and password do not match"),
     ("standard_user", "", "Password is required"),
-    ("locked_out_user","secret_sauce","Epic sadface: Sorry, this user has been locked out.")
+    ("locked_out_user","secret_sauce","Sorry, this user has been locked out."),
 
 ])
 def test_invalid_login(page: Page, username, password, error):
